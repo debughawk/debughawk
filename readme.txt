@@ -119,7 +119,7 @@ DebugHawk monitors front end and back end performance together. Alongside Core W
 
 = Will DebugHawk slow down my WordPress site? =
 
-Not noticeably. In our tests it adds around 1 ms of server time to a typical page, about 1% of the time WordPress takes to build it, and around 45 KB of memory. A heavy page running 1,000 queries adds around 7 ms. In the browser, the script is under 9 KB compressed, loads asynchronously and sends its data with the Beacon API when the visitor leaves, so it doesn't hold up your content.
+Not noticeably. In our tests it adds around 1 ms of server time to a typical page, about 1% of the time WordPress takes to build it, and around 45 KB of memory. A heavy page running 1,000 queries adds around 7 ms. In the browser, the script is about 11 KB compressed, loads asynchronously and sends its data with the Beacon API when the visitor leaves, so it doesn't hold up your content.
 
 = How does DebugHawk work with Query Monitor? =
 
@@ -174,6 +174,15 @@ This plugin connects to DebugHawk, a performance monitoring service, to record a
 * **Browser script:** monitored pages load the monitoring script from `cdn.debughawk.com`.
 
 See the DebugHawk [terms of service](https://debughawk.com/terms) and [privacy policy](https://debughawk.com/privacy).
+
+== Screenshots ==
+
+1. Every WordPress site you look after on one screen, with time to first byte, LCP, server time, page cache hit rate and slow queries.
+2. A site's overview: Core Web Vitals and server timings from real visitors, with caching, database and external request summaries.
+3. Slow and duplicate database queries, grouped by statement, with the plugin or theme that ran them and values replaced by placeholders.
+4. External HTTP requests made while pages build, by domain and by the plugin, theme or core code that made them.
+5. Every pageview with its status, cache result, TTFB, LCP and PHP time.
+6. The shareable report: a live link your client opens without logging in.
 
 == Changelog ==
 
